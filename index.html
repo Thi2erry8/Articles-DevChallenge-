@@ -24,22 +24,54 @@
       }
 
       body {
-        height: 100vh;
+        min-height: 100vh;
         display: flex;
         flex-direction: column;
         justify-content: center;
         align-items: center;
+        font-family: 'Poppins';
+        gap: 2em;
       }
 
-      .author-info {
-        font-size: 14px;
+      .title {
+        font-size: 1.2rem;
+        width: 70%;
+        font-weight: 600;
         text-align: center;
         margin-top: 16px;
-        color: rgb(55, 65, 81);
+        /* color: rgb(55, 65, 81); */
       }
 
-      .author-info a {
+      a {
         text-decoration: none;
+      }
+      p{
+        color: #4D5562;
+      }
+      .info-box{
+         display: flex;
+        flex-direction: column;
+        width: 80%;
+        gap: 2em;
+      }
+      .container{
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+        gap: 4em;
+      }
+      .info_side{
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: start;
+        gap: 0.5em;
+      }
+      img{
+          border-radius: 5px;
       }
     </style>
   </head>
@@ -65,7 +97,46 @@
     -->
 
     <div class="title">
-          <h1></h1>
+          <h1>We release interesting articles about technology</h1>
+    </div>
+ 
+    <div class="">
+          <img src="./resources/Seperator.svg" alt="">
+    </div>
+ 
+    <div class="info-box">
+           <div class="container">
+                 <div class="img_side">
+                       <img height="100px" src="./resources/photo_1.png" alt="cloud">
+                 </div>
+                 <div class="info_side">
+                        <h3>Unlocking the Power of Cloud: A Guide to Scalable Solutions</h3>
+                        <p>November 12, 2024</p>
+                 </div>
+
+           </div>
+
+           <div class="container">
+                 <div class="img_side">
+                       <img height="100px" src="./resources/photo_2.png" alt="cloud">
+                 </div>
+                 <div class="info_side">
+                        <h3>The Future of AI:How Machine Learning is Revolutionizing Industries</h3>
+                        <p>November 12, 2024</p>
+                 </div>
+
+           </div>
+
+           <div class="container">
+                 <div class="img_side">
+                       <img height="100px" src="./resources/photo_3.png" alt="cloud">
+                 </div>
+                 <div class="info_side">
+                        <h3>The Impact of 5G on Business : How Faster Networks are Transforming the Way We Work</h3>
+                        <p>November 12, 2024</p>
+                 </div>
+
+           </div>
     </div>
   </body>
 </html>
